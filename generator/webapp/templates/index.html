@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generator UI</title>
+    <style>
+      body{font-family:Arial,Helvetica,sans-serif;margin:40px}
+      label{display:block;margin-top:12px}
+      input, select{padding:8px;width:320px}
+      button{margin-top:16px;padding:10px 16px}
+    </style>
+  </head>
+  <body>
+    <h2>Создать новую сеть</h2>
+    <form action="/generate" method="post">
+      <label>Шаблон
+        <select name="template">
+          <option value="bitcoin">Bitcoin-like</option>
+          <option value="ton">TON-like</option>
+        </select>
+      </label>
+      <label>Название
+        <input name="name" required />
+      </label>
+      <label>Тикер
+        <input name="ticker" required />
+      </label>
+      <label>Максимальная эмиссия
+        <input name="max_supply" required value="21000000" />
+      </label>
+      <label>Halving (blocks, optional)
+        <input name="halving" />
+      </label>
+      <button type="submit">Сгенерировать и скачать ZIP</button>
+    </form>
+  </body>
+</html>

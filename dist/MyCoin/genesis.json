@@ -1,0 +1,20 @@
+{
+  "chain_type": "bitcoin-like",
+  "consensus": "pow",
+  "pow": {
+    "algo": "sha256",
+    "retargeting": "bitcoin-style"
+  },
+  "emission": {
+    "max_supply": 21000000,
+    "halving_interval": 210000
+  },
+  "params": {
+    "block_time_seconds": 600,
+    "block_size_bytes": 1000000
+  },
+  "name": "MyCoin",
+  "ticker": "MYC",
+  "max_supply": 21000000,
+  "created_at": "2026-05-24T19:20:50.093952Z"
+}

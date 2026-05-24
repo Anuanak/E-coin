@@ -1,0 +1,18 @@
+{
+  "genesis": {
+    "chain_type": "ton-like",
+    "consensus": "poa",
+    "sharding": {
+      "account_sharding": true,
+      "dynamic_sharding": true
+    },
+    "vm": "tvm",
+    "emission": {
+      "max_supply": 1000000000
+    },
+    "params": {
+      "target_block_time_ms": 500,
+      "initial_shards": 4
+    }
+  }
+}
